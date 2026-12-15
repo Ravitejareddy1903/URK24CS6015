@@ -1,10 +1,38 @@
-cd \~\\URK24CS6015
+\# Experiment 1: Git Essentials
 
-git remote -v
+Course Code: 24CS2019
 
-mkdir student-work\\Experiment-01
+Experiment Number: 01
 
-cd student-work\\Experiment-01
+\## Aim
 
-notepad README.md
+To perform basic Git operations.
+
+\## Student Details
+
+Name: CHITTEM REDDY RAVI TEJA REDDY
+
+Register Number: URK24CS6015
+
+\## Git Operations
+
+1\. Git Configuration
+
+2\. Repository Cloning
+
+3\. Git Add
+
+4\. Git Commit
+
+5\. Git Push
+
+6\. Branch Creation
+
+7\. Pull Request
+
+8\. Merge
+
+\## Result
+
+Git operations were successfully performed.
 
